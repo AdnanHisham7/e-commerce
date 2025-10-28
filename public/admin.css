@@ -1,0 +1,708 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+  background-color: #F5F6F7;
+  min-height: 100vh;
+  display: flex;
+  color: #000000;
+  font-size: 14px;
+  font-family: "Poppins", sans-serif !important;
+}
+
+.login-container {
+  width: 460px !important;
+  padding: 50px 40px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 10px;
+  min-height: 70vh;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  text-align: start;
+}
+
+.sub-heading {
+  color: rgb(1, 20, 111);
+  font-weight: 600;
+}
+
+.content {
+  margin-left: 16.6667%;
+  background-color: rgb(245, 246, 247) !important;
+  padding: 20px;
+}
+
+.content nav {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 83.3333%;
+  padding: 12px;
+  background-color: #FFFFFF;
+}
+
+.search-bar {
+  margin-bottom: 40px !important;
+}
+
+.dataTables_filter {
+  display: none;
+}
+
+.sidebar {
+  background-color: #ffffff;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.223) !important;
+  /* Example values for a shadow */
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 16.6667%;
+  /* This is 2 columns out of 12 (col-2) */
+  background-color: #f8f9fa;
+  /* Adjust this to match your theme */
+  padding-top: 20px;
+  z-index: 1000;
+  /* Ensure it stays on top */
+  overflow-y: auto;
+}
+
+.user-sidebar {
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.223) !important;
+  /* Example values for a shadow */
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 160vh;
+  width: 16.6667%;
+  /* This is 2 columns out of 12 (col-2) */
+  background-color: #f8f9fa;
+  /* Adjust this to match your theme */
+  padding-top: 20px;
+  z-index: 1000;
+  /* Ensure it stays on top */
+  overflow-y: auto;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.alert-danger {
+  color: rgb(253, 100, 100);
+  background-color: transparent !important;
+}
+
+.nav-link {
+  color: #333;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+}
+
+.nav-item:hover {
+  background-color: rgb(245, 246, 247) !important;
+}
+
+.nav-link i {
+  margin-right: 20px !important;
+}
+
+.nav-link.active {
+  font-weight: 600;
+  color: rgb(2, 69, 176) !important;
+  background-color: #e9ecef;
+}
+
+.create-account {
+  margin-top: 20px;
+}
+
+.btn {
+  font-size: 14px;
+  padding: 4px 6px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.login-container .form-control {
+  color: rgb(0, 0, 0);
+  border: none;
+  border-bottom: 1px solid #ccc;
+  /* Adjust color as needed */
+  background-color: transparent;
+  outline: none;
+  padding: 5px 0;
+  /* Adjust padding as needed */
+}
+
+.login-container .form-control:focus {
+  color: rgb(0, 0, 0);
+  border: none !important;
+  border-bottom: 1px solid #ccc;
+  /* Adjust color as needed */
+  background-color: transparent;
+  outline: none !important;
+  padding: 5px 0;
+  /* Adjust padding as needed */
+  border-bottom-color: #007bff;
+  /* Change color to blue on focus */
+}
+
+.custom-button-2 {
+  margin-right: -10px;
+  margin-left: 10px;
+  align-items: center;
+  background-color: #e7eeff;
+  background-position: 0 0;
+  border: 1px solid #FEE0E0;
+  border-radius: 11px;
+  box-sizing: border-box;
+  color: #2c32d3;
+  cursor: pointer;
+  display: flex;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 20px;
+  list-style: outside url(https://www.smashingmagazine.com/images/bullet.svg) none;
+  padding: 2px 12px;
+  text-align: left;
+  text-decoration: none;
+  text-shadow: none;
+  text-underline-offset: 1px;
+  transition: border .2s ease-in-out, box-shadow .2s ease-in-out;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  word-break: break-word;
+}
+
+.custom-button-2:active:hover,
+.custom-button-2:focus:hover,
+.custom-button-2:focus {
+  background-color: #2c4bd3;
+  box-shadow: rgba(0, 0, 0, 0.12) 0 1px 3px 0 inset;
+  color: #FFFFFF;
+}
+
+.custom-button-2:hover {
+  background-color: #e7eeff;
+  border-color: #a4d3fa;
+}
+
+
+.custom-button {
+  margin-right: -10px;
+  margin-left: 10px;
+  align-items: center;
+  background-color: #FFE7E7;
+  background-position: 0 0;
+  border: 1px solid #FEE0E0;
+  border-radius: 11px;
+  box-sizing: border-box;
+  color: #D33A2C;
+  cursor: pointer;
+  display: flex;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 20px;
+  list-style: outside url(https://www.smashingmagazine.com/images/bullet.svg) none;
+  padding: 2px 12px;
+  text-align: left;
+  text-decoration: none;
+  text-shadow: none;
+  text-underline-offset: 1px;
+  transition: border .2s ease-in-out, box-shadow .2s ease-in-out;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  word-break: break-word;
+}
+
+.custom-button:active,
+.custom-button:hover,
+.custom-button:focus {
+  outline: 0;
+}
+
+
+.custom-button:active {
+  background-color: #D33A2C;
+  box-shadow: rgba(0, 0, 0, 0.12) 0 1px 3px 0 inset;
+  color: #FFFFFF;
+}
+
+.custom-button:hover {
+  background-color: #FFE3E3;
+  border-color: #FAA4A4;
+}
+
+.custom-button:active:hover,
+.custom-button:focus:hover,
+.custom-button:focus {
+  background-color: #D33A2C;
+  box-shadow: rgba(0, 0, 0, 0.12) 0 1px 3px 0 inset;
+  color: #FFFFFF;
+}
+
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table thead th {
+  background-color: #f8f9fa;
+  padding: 10px;
+}
+
+.table th,
+.table td {
+  padding: 12px;
+  color: rgba(57, 57, 57, 0.866);
+  text-align: center;
+  vertical-align: middle;
+}
+
+td a {
+  text-decoration: none;
+}
+
+td button {
+  margin-bottom: 5px;
+}
+
+.table tbody tr {
+  border-top: 1px solid #dee2e6;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.table tbody tr:hover {
+  background-color: #e9ecef;
+}
+
+.table .badge {
+  font-size: 12px;
+  padding: 5px 10px;
+}
+
+.table th:first-child,
+.table td:first-child {
+  border-left: 0;
+}
+
+.table th:last-child,
+.table td:last-child {
+  border-right: 0;
+}
+
+.table thead th {
+  border-bottom: 1px solid #dee2e6;
+}
+
+.table tbody td {
+  border-top: 1px solid #dee2e6;
+}
+
+.fa-chart-line,
+.fa-users,
+.fa-cart-shopping,
+.fa-sitemap,
+.fa-list,
+.fa-tag,
+.fa-file,
+.fa-money-bill,
+.fa-ticket-simple,
+.fa-solid {
+  margin-right: 20px !important;
+}
+
+.fa-arrow-right-from-bracket,
+.fa-user {
+  margin-right: 8px !important;
+}
+
+.input-error {
+  border-color: red;
+}
+
+.table {
+  width: 100% !important;
+  /* Full width table */
+  margin-top: 20px !important;
+  border-collapse: collapse !important;
+}
+
+.table th,
+.table td {
+  padding: 12px !important;
+  text-align: left !important;
+  border: 1px solid #dee2e6 !important;
+  /* Light border for table cells */
+}
+
+.table-dark {
+  background-color: #343a40 !important;
+  /* Dark background for thead */
+  color: white !important;
+  /* White text for thead */
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: #f2f2f2 !important;
+  /* Light gray for odd rows */
+}
+
+.button-group {
+  display: flex !important;
+  justify-content: center !important;
+  margin-top: 20px !important;
+}
+
+.button-group .btn {
+  margin: 0 5px !important;
+  /* Spacing between buttons */
+}
+
+
+
+
+
+
+.stats-section, 
+.best-selling-section, 
+.dashboard-section {
+  margin-bottom: 30px;
+}
+
+.stats-container {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.best-selling-container {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.stat-box {
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  flex: 1;
+  margin: 0 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  color: #fff;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.stat-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.stat-box span {
+  font-weight: bold;
+  font-size: 1.5em;
+}
+
+/* Adjusted box styles for specific stat boxes */
+.stat-box-1 {
+  background: linear-gradient(135deg, #a3c1e0, #4b8da8, #2f4c57);
+}
+
+.stat-box-2 {
+  background: linear-gradient(135deg, #c1c5d9, #5a7f66, #3b3b3b);
+}
+
+.stat-box-3 {
+  background: linear-gradient(135deg, #d4c300, #7d5c2c, #3e3b30);
+}
+
+.stat-box-4 {
+  background: linear-gradient(135deg, #52557a, #47496f);
+}
+
+.stat-box-5 {
+  background: linear-gradient(135deg, #cc9a65, #aa663f);
+}
+
+
+/* Centering the form and container */
+.dashboard-section .report-section {
+  display: flex !important;
+  margin-top: 50px;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: start !important; /* Full viewport height */
+  background-color: #f4f4f4 !important; /* Subtle background for contrast */
+}
+
+/* Title styling */
+.dashboard-section .dashboard-title {
+  font-size: 2rem !important;
+  font-weight: 600 !important;
+  color: #333 !important;
+  margin-bottom: 30px !important;
+}
+
+/* Styling the form */
+.dashboard-section .report-form {
+  background-color: #fff !important;
+  padding: 30px !important;
+  border-radius: 10px !important;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1) !important; /* Subtle shadow for depth */
+  max-width: 400px !important; /* Limit the width for a minimalist look */
+  width: 100% !important;
+}
+
+/* Form group styling */
+.dashboard-section .form-group {
+  margin-bottom: 20px !important;
+}
+
+/* Label styling */
+.dashboard-section .form-label {
+  display: block !important;
+  font-size: 1rem !important;
+  font-weight: 500 !important;
+  /* margin-bottom: 10px !important; */ 
+  color: #333 !important;
+}
+
+/* Input and select styling */
+.dashboard-section .form-select,
+.dashboard-section .form-input {
+  width: 100% !important;
+  margin: 0!important;
+  padding: 10px !important;
+  font-size: 1rem !important;
+  border: 1px solid #ccc !important;
+  border-radius: 5px !important;
+  background-color: #fff !important;
+  transition: border-color 0.3s ease !important;
+}
+
+/* Hover and focus effects */
+.dashboard-section .form-select:focus,
+.dashboard-section .form-input:focus {
+  border-color: #333 !important;
+  outline: none !important;
+}
+
+/* Button styling */
+.dashboard-section .generate-report-btn {
+  width: 100% !important;
+  padding: 12px !important;
+  background-color: #333 !important;
+  color: #fff !important;
+  font-size: 1rem !important;
+  border: none !important;
+  border-radius: 5px !important;
+  cursor: pointer !important;
+  transition: background-color 0.3s ease !important;
+}
+
+.dashboard-section .generate-report-btn:hover {
+  background-color: #555 !important;
+}
+
+
+
+/* Download buttons */
+.downloadExcelbtn, .downloadPdfbtn {
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.downloadExcelbtn {
+  background-color: green;
+  color: white;
+}
+
+.downloadPdfbtn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.downloadExcelbtn:hover {
+  background-color: darkgreen; /* Darker green on hover */
+}
+
+.downloadPdfbtn:hover {
+  background-color: #c82333; /* Darker red on hover */
+}
+
+
+/* General link style */
+.more-analytics-link {
+  font-weight: bold;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.more-analytics-link:hover {
+  text-decoration: underline;
+  color: #0056b3;
+}
+
+/* Flex container for side-by-side layout */
+.analytics-flex-container {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between; /* Evenly distribute space */
+  gap: 20px; /* Adds space between the sections */
+}
+
+/* Box styling with width control */
+.analytics-box {
+  width: 32%; /* Each box takes up roughly 4 columns out of 12 (33.33% minus a bit for spacing) */
+  padding: 20px;
+  border: 1px solid #ddd; /* Subtle border */
+  border-radius: 8px; /* Soft corners */
+  background-color: #f9f9f9; /* Light background color for contrast */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Minimal shadow for depth */
+  transition: box-shadow 0.3s ease;
+}
+
+/* Hover effect for interactivity */
+.analytics-box:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Header styling */
+.analytics-header {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* List styling */
+.analytics-list {
+  list-style-type: none;
+  padding-left: 0;
+  margin-bottom: 20px;
+}
+
+.analytics-list li {
+  font-size: 1rem;
+  line-height: 1.5;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+  color: #555; /* Subtle text color */
+}
+
+.item-name {
+  font-weight: 500;
+  color: #333;
+}
+
+/* Last item border fix */
+.analytics-list li:last-child {
+  border-bottom: none;
+}
+
+/* Empty box to take up remaining space (4 out of 12) */
+.empty-box {
+  width: 32%; /* This empty box will fill the remaining space */
+  background-color: transparent; /* Keeps it visually invisible */
+}
+
+
+.toast {
+  border-radius: 12px !important;  /* Rounded corners */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3) !important;  /* Drop shadow */
+  margin-top: 20px !important;
+  border: none!important;
+  font-weight: bold !important;   /* Bold text */
+}
+
+
+.toast-success .toast-message:before {
+  display: none!important;
+}
+
+
+.toast-success {
+  background-color: rgb(255, 255, 255) !important;
+  color: rgb(0, 90, 22) !important;
+}
+
+
+.suggestions {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #fff;
+  max-height: 150px;
+  overflow-y: auto;
+  margin-top: 5px;
+}
+
+.suggestion-item {
+  padding: 8px;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+}
+
+.suggestion-item:hover {
+  background-color: #f0f0f0;
+}
+
+.no-suggestions {
+  padding: 8px;
+  text-align: center;
+  color: #888;
+}
+
+
+
+@media (max-width: 768px) {
+  .analytics-flex-container {
+      flex-direction: column; /* Stacks the sections vertically on smaller screens */
+  }
+
+  .analytics-box {
+      margin-bottom: 20px; /* Adds space between stacked sections */
+  }
+}
+
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .dashboard-section .report-form {
+      padding: 20px !important;
+  }
+
+  .dashboard-section .dashboard-title {
+      font-size: 1.5rem !important;
+  }
+
+  .dashboard-section .form-select,
+  .dashboard-section .form-input {
+      font-size: 0.9rem !important;
+  }
+}
